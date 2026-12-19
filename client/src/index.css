@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+  
+  body {
+    background-color: #070B12;
+    color: #E2E8F0;
+    overflow-x: hidden;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #070B12;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #1E293B;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #334155;
+  }
+}
+
+/* User-invalid modern validation feedback styling */
+input:user-invalid, textarea:user-invalid {
+  border-color: #EF4444 !important;
+  background-color: rgba(239, 68, 68, 0.05) !important;
+}
+
+input:user-valid:not(:placeholder-shown), textarea:user-valid:not(:placeholder-shown) {
+  border-color: #10B981 !important;
+}
+
+/* Utility to hide content visually while keeping it in the accessibility tree */
+.visually-hidden {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
